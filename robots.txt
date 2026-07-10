@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://puertoricobioluminescencetours.com/sitemap.xml
