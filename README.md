@@ -15,3 +15,16 @@ Upload all files to the root of the GitHub repository. In Netlify, connect the r
 
 ## Important
 La Parguera is presented as the main operation. Fajardo and Vieques are clearly labeled “Call for availability.” Review prices, booking policies and operating claims before publishing.
+
+
+## V2 update
+- CSS fixed for the current GitHub structure.
+- `styles.css` and `site.js` are now in the repository root.
+- HTML files load `/styles.css?v=2` and `/site.js?v=2`.
+- Added four SEO pages:
+  - Best Time to Visit Puerto Rico Bio Bays
+  - What to Bring on a Bio Bay Tour
+  - Kayak Rentals La Parguera
+  - Things to Do in La Parguera
+
+Upload all files in this package and choose Replace when GitHub reports duplicate names.
