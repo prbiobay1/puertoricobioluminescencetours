@@ -3,7 +3,7 @@
 Static, mobile-first website prepared for free Netlify hosting.
 
 ## Contact details included
-- Phone: (939) 344-5023
+- Phone: (787-209-1267 
 - Email: parguerakayakrental@gmail.com
 - Main location: 86 Ave. Ángel Luis López, La Parguera, Lajas, PR 00667
 - Google Maps: https://maps.app.goo.gl/6HhKhnt9XTcaCR4C6?g_st=ac
